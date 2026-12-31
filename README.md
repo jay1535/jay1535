@@ -1,198 +1,153 @@
-<!-- ================= PALETTE =================
-BG        = #000000
-PRIMARY   = #00FF41   (matrix green)
-SECONDARY = #008F11   (deep green)
-TEXT      = #FFFFFF
-STREAK    = #39FF14 / #00FF41 / #000000  (bright green, streak widget only)
-Design direction: "Cyber Matrix" — pure black background,
-matrix green as the single accent, white for supporting text.
-================================================ -->
 
 <div align="center">
 
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080612,50:2E1065,100:7C3AED&text=JAYANT%20RAJENDRA%20HABBU&fontColor=E9D5FF&fontSize=36&fontAlignY=45&animation=fadeIn&stroke=A855F7&strokeWidth=1"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&fontColor=00FF41&height=180&section=header&animation=twinkling" />
+### `ASSOCIATE SOFTWARE ENGINEER` · `FULL-STACK DEVELOPER`
 
-<br/><br/>
-
-<h1 style="letter-spacing:6px; font-weight:800; color:#00FF41;">JAYANT&nbsp;&nbsp;RAJENDRA&nbsp;&nbsp;HABBU</h1>
-
-**`ASSOCIATE SOFTWARE ENGINEER @ THOMSON REUTERS`**  &nbsp;·&nbsp;  **`FULL-STACK DEVELOPER`**
+**Crafting digital experiences. Solving problems. Building what's next.**
 
 <br/>
 
-![divider](https://img.shields.io/badge/‎-00FF41?style=flat-square&labelColor=00FF41)
+<a href="https://linkedin.com/in/jayant-habbu"><img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:habbujayanth@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://instagram.com/jayant._.762"><img src="https://img.shields.io/badge/INSTAGRAM-7C3AED?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=800&color=00FF41&center=true&vCenter=true&width=850&lines=%24+whoami+%E2%86%92+Associate+Software+Engineer+%40+Thomson+Reuters;%24+skills+%E2%86%92+React+%7C+Next.js+%7C+.NET+%7C+C%23+%7C+Java;%24+focus+%E2%86%92+DSA+%2B+Scalable+Web+Apps;%24+cat+open-to.txt+%E2%86%92+Collaboration+%26+New+Opportunities;%24+status+%E2%86%92+Always+Shipping+%F0%9F%9A%80" />
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/jayant-habbu"><img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=00FF41" /></a>&nbsp;&nbsp;
-<a href="mailto:habbujayanth@gmail.com"><img src="https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=00FF41" /></a>&nbsp;&nbsp;
-<a href="https://instagram.com/jayant._.762"><img src="https://img.shields.io/badge/Instagram-00FF41?style=for-the-badge&logo=instagram&logoColor=000000&labelColor=00FF41" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=jay1535&label=Profile%20Views&color=00FF41&style=for-the-badge" />
-&nbsp;&nbsp;
-<img src="https://img.shields.io/github/followers/jay1535?label=Followers&style=for-the-badge&color=00FF41&labelColor=000000" />
-
-<br/><br/><br/>
-
-<img src="./assets/gitgif-removebg-preview.png" width="260" />
-
-<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=jay1535&label=PROFILE+VIEWS&color=7C3AED&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/jay1535?label=FOLLOWERS&style=flat-square&color=A855F7&labelColor=0B0715"/>
 
 </div>
 
-&nbsp;
+---
 
-## `> whoami`
-
-<br/>
-
-I'm an **Associate Software Engineer at Thomson Reuters** who designs and develops modern, scalable, and user-focused web applications. I enjoy solving complex problems, writing clean and maintainable code, and continuously growing my technical skills.
-
-<br/>
-
-```bash
-$ cat .profile
-
-ROLE     =  Associate Software Engineer @ Thomson Reuters
-DOMAIN   =  Full-Stack Development | DSA | Modern Web Tech
-STACK    =  React | Next.js | Node.js | Java | C# | .NET
-OPEN_TO  =  Collaboration | Learning Opportunities | Exciting Projects
-```
-
-<br/><br/>
-
-## `> ls /tech-stack`
-
-<br/>
-
-**Languages**
-<p><img src="https://skillicons.dev/icons?i=java,cs,python,c,dart&theme=dark" /></p>
-
-<br/>
-
-**Web Technologies**
-<p><img src="https://skillicons.dev/icons?i=html,css,javascript,typescript&theme=dark" /></p>
-
-<br/>
-
-**Frameworks & Libraries**
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,dotnet,django,flask,flutter&theme=dark" /></p>
-
-<br/>
-
-**Databases & Backend Services**
-<p><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" /></p>
-
-<br/>
-
-**Tools & Utilities**
-<p><img src="https://skillicons.dev/icons?i=git,github,postman,jest,figma&theme=dark" /></p>
-
-<br/>
-
-**IDEs & Platforms**
-<p><img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,jupyter&theme=dark" /></p>
-
-<br/><br/>
-
-## `> cat expertise.md`
-
-<br/>
-
-| Domain | Proficiency | Details |
-| :-- | :-- | :-- |
-| Full-Stack Web Development | Strong | React, Next.js, MERN stack |
-| Backend APIs & System Design | Growing | Node.js, Express, .NET, REST APIs |
-| C# / .NET Development | Growing | Object-oriented design, .NET ecosystem |
-| Java & DSA | Strong | Problem-solving, algorithmic thinking |
-| Databases | Intermediate | MongoDB, MySQL, PostgreSQL, Firebase |
-| Mobile | Learning | Flutter / Dart |
-
-<br/><br/>
-
-## `> github-stats --live`
-
-<br/>
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jay1535&show_icons=true&hide_border=true&title_color=00FF41&icon_color=008F11&text_color=FFFFFF&bg_color=000000" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=jay1535&hide_border=true&background=000000&stroke=39FF14&ring=00FF41&fire=39FF14&currStreakLabel=00FF41&sideLabels=39FF14&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=00FF41" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jay1535&bg_color=000000&color=00FF41&line=008F11&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=jay1535&theme=matrix&no-frame=true&column=7&bg_color=000000" width="100%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jay1535&theme=github_dark" width="100%" />
-
-</div>
-
-<br/><br/>
-
-## `> cat current-focus.yaml`
-
-<br/>
+## `01 / ABOUT ME`
 
 ```yaml
-learning:
-  - Data Structures & Algorithms — deeper, more consistent practice
-  - C# and the .NET ecosystem
-
-building:
-  - Full-stack applications with scalable, maintainable architecture
-
-open_to:
-  - Collaboration on interesting projects
-  - New learning opportunities as an Associate Software Engineer
+name: Jayant Rajendra Habbu
+role: Associate Software Engineer
+company: Thomson Reuters
+interests:
+  - Full-Stack Engineering
+  - Data Structures & Algorithms
+  - Scalable Web Applications
+  - Backend Development
+mindset: Learn. Build. Improve. Repeat.
 ```
 
-<br/><br/>
+I'm an **Associate Software Engineer at Thomson Reuters**, passionate about building modern, scalable, and user-focused applications.
 
-## `> connect --with-me`
+I enjoy exploring technologies, solving challenging programming problems, designing clean architectures, and turning ideas into practical software.
 
-<br/>
+---
 
-<p align="center">
-  <a href="https://linkedin.com/in/jayant-habbu"><img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=00FF41" /></a>&nbsp;&nbsp;
-  <a href="mailto:habbujayanth@gmail.com"><img src="https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=00FF41" /></a>&nbsp;&nbsp;
-  <a href="https://instagram.com/jayant._.762"><img src="https://img.shields.io/badge/Instagram-00FF41?style=for-the-badge&logo=instagram&logoColor=000000&labelColor=00FF41" /></a>
+## `02 / TECH ARSENAL`
+
+**LANGUAGES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,cs,python,c,dart&theme=dark"/>
 </p>
 
-<br/>
+**FRONTEND**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jay1535/jay1535/output/github-contribution-snake.svg" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,redux&theme=dark"/>
 </p>
+
+**BACKEND & FRAMEWORKS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,django,flask&theme=dark"/>
+</p>
+
+**DATABASES & SERVICES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark"/>
+</p>
+
+**TOOLS & ENVIRONMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,jest,figma,vscode,idea,pycharm&theme=dark"/>
+</p>
+
+---
+
+## `03 / WHAT I WORK WITH`
+
+| Domain | Technologies |
+|:--|:--|
+| Frontend | React, Next.js, HTML, CSS, TypeScript |
+| Backend | Node.js, Express, C#, .NET |
+| Programming | Java, C#, Python |
+| Databases | PostgreSQL, MySQL, MongoDB |
+| Development | REST APIs, Git, Postman |
+| Problem Solving | DSA, LeetCode |
+
+---
+
+## `04 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=jay1535&show_icons=true&hide_border=true&bg_color=0B0715&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&ring_color=7C3AED"/>
+
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=jay1535&hide_border=true&background=0B0715&stroke=7C3AED&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF"/>
+
+</div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&fontColor=00FF41&section=footer&height=140&animation=twinkling" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jay1535&bg_color=0B0715&color=C084FC&line=7C3AED&point=FFFFFF&area=true&area_color=4C1D95&hide_border=true"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=jay1535&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8"/>
+
+</div>
+
+---
+
+## `05 / CURRENTLY EXPLORING`
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Exploring+C%23+%26+.NET;Improving+Data+Structures+%26+Algorithms;Building+Scalable+Full-Stack+Applications;Learning+System+Design;Always+Building+Something+New"/>
+
+</div>
+
+- Deepening my understanding of Data Structures & Algorithms.
+- Exploring C# and the .NET ecosystem.
+- Building full-stack applications with maintainable architecture.
+- Improving backend engineering and API development skills.
+
+---
+
+## `06 / LET'S CONNECT`
+
+<div align="center">
+
+**Have an interesting idea? Let's build something together.**
+
+<a href="https://linkedin.com/in/jayant-habbu"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+<a href="mailto:habbujayanth@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-A855F7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/jay1535/jay1535/output/github-contribution-snake.svg"/>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2E1065,100:080612&height=120&section=footer"/>
+
 </div>
